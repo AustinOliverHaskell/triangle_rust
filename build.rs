@@ -2,6 +2,10 @@ use std::env;
 use std::path::PathBuf;
 
 fn main() {
+
+    /// --------------------------
+    /// ----- build triangle -----
+    /// --------------------------
     cc::Build::new()
         .file("triangle/triangle.c")
         // .file("triangle/triangle.h")
